@@ -1,0 +1,560 @@
+{
+  "vars": ["floor_finished", "birth_registered", "water_on_premises", "roof_finished", "television", "improved_sanitation", "age_months", "wall_finished", "crowding_index", "child_sex", "food_group_count", "minimum_dietary_diversity", "severe_child_food_poverty", "moderate_child_food_poverty", "any_child_food_poverty", "breastfed_yesterday", "animal_source_food", "egg_group", "flesh_food_group", "dairy_group", "sweet_food", "sweet_drink", "meal_frequency", "residence", "wealth_quintile", "maternal_education", "household_head_education", "household_head_age", "household_size", "children_under5_household", "improved_drinking_water", "water_collection_time", "water_insufficient", "toilet_shared", "handwashing_water", "electricity", "mobile_phone", "internet_home", "owns_land", "owns_animals"],
+  "columns": ["floor_finishedNo", "floor_finishedYes", "floor_finishedMissing/Not collected", "birth_registeredYes", "birth_registeredMissing/Not collected", "water_on_premisesYes", "water_on_premisesMissing/Not collected", "roof_finishedYes", "roof_finishedMissing/Not collected", "televisionYes", "televisionMissing/Not collected", "improved_sanitationYes", "improved_sanitationMissing/Not collected", "age_months", "wall_finishedYes", "wall_finishedMissing/Not collected", "crowding_index", "crowding_index_missing", "child_sexMale", "food_group_count", "minimum_dietary_diversityYes", "minimum_dietary_diversityMissing/Not collected", "severe_child_food_povertyYes", "severe_child_food_povertyMissing/Not collected", "moderate_child_food_povertyYes", "moderate_child_food_povertyMissing/Not collected", "any_child_food_povertyYes", "any_child_food_povertyMissing/Not collected", "breastfed_yesterdayYes", "breastfed_yesterdayMissing/Not collected", "animal_source_foodYes", "animal_source_foodMissing/Not collected", "egg_groupYes", "egg_groupMissing/Not collected", "flesh_food_groupYes", "flesh_food_groupMissing/Not collected", "dairy_groupYes", "dairy_groupMissing/Not collected", "sweet_foodYes", "sweet_foodMissing/Not collected", "sweet_drinkYes", "sweet_drinkMissing/Not collected", "meal_frequency", "meal_frequency_missing", "residenceRural", "residenceUrban", "wealth_quintileMiddle", "wealth_quintileMissing/Not collected", "wealth_quintilePoorest", "wealth_quintileRichest", "wealth_quintileSecond", "maternal_educationMissing/Not collected", "maternal_educationOther/rare", "maternal_educationOther/unspecified", "maternal_educationSecondary", "household_head_educationMissing/Not collected", "household_head_educationNone", "household_head_educationOther/rare", "household_head_educationOther/unspecified", "household_head_educationSecondary", "household_head_age", "household_head_age_missing", "household_size", "household_size_missing", "children_under5_household", "improved_drinking_waterYes", "improved_drinking_waterMissing/Not collected", "water_collection_time", "water_collection_time_missing", "water_insufficientYes", "water_insufficientMissing/Not collected", "toilet_sharedYes", "toilet_sharedMissing/Not collected", "handwashing_waterYes", "handwashing_waterMissing/Not collected", "electricityYes", "electricityMissing/Not collected", "mobile_phoneYes", "mobile_phoneMissing/Not collected", "internet_homeYes", "internet_homeMissing/Not collected", "owns_landYes", "owns_landMissing/Not collected", "owns_animalsYes", "owns_animalsMissing/Not collected"],
+  "numeric": {
+    "age_months": {
+      "median": 15,
+      "missing_indicator": false
+    },
+    "crowding_index": {
+      "median": 3,
+      "missing_indicator": true
+    },
+    "food_group_count": {
+      "median": 3,
+      "missing_indicator": false
+    },
+    "meal_frequency": {
+      "median": 3,
+      "missing_indicator": true
+    },
+    "household_head_age": {
+      "median": 41,
+      "missing_indicator": true
+    },
+    "household_size": {
+      "median": 5,
+      "missing_indicator": true
+    },
+    "children_under5_household": {
+      "median": 2,
+      "missing_indicator": false
+    },
+    "water_collection_time": {
+      "median": 15,
+      "missing_indicator": true
+    }
+  },
+  "categorical": {
+    "floor_finished": {
+      "levels": ["No", "Yes", "Missing/Not collected"],
+      "binary": true
+    },
+    "birth_registered": {
+      "levels": ["No", "Yes", "Missing/Not collected"],
+      "binary": true
+    },
+    "water_on_premises": {
+      "levels": ["No", "Yes", "Missing/Not collected"],
+      "binary": true
+    },
+    "roof_finished": {
+      "levels": ["No", "Yes", "Missing/Not collected"],
+      "binary": true
+    },
+    "television": {
+      "levels": ["No", "Yes", "Missing/Not collected"],
+      "binary": true
+    },
+    "improved_sanitation": {
+      "levels": ["No", "Yes", "Missing/Not collected"],
+      "binary": true
+    },
+    "wall_finished": {
+      "levels": ["No", "Yes", "Missing/Not collected"],
+      "binary": true
+    },
+    "child_sex": {
+      "levels": ["Female", "Male"],
+      "binary": false
+    },
+    "minimum_dietary_diversity": {
+      "levels": ["No", "Yes", "Missing/Not collected"],
+      "binary": true
+    },
+    "severe_child_food_poverty": {
+      "levels": ["No", "Yes", "Missing/Not collected"],
+      "binary": true
+    },
+    "moderate_child_food_poverty": {
+      "levels": ["No", "Yes", "Missing/Not collected"],
+      "binary": true
+    },
+    "any_child_food_poverty": {
+      "levels": ["No", "Yes", "Missing/Not collected"],
+      "binary": true
+    },
+    "breastfed_yesterday": {
+      "levels": ["No", "Yes", "Missing/Not collected"],
+      "binary": true
+    },
+    "animal_source_food": {
+      "levels": ["No", "Yes", "Missing/Not collected"],
+      "binary": true
+    },
+    "egg_group": {
+      "levels": ["No", "Yes", "Missing/Not collected"],
+      "binary": true
+    },
+    "flesh_food_group": {
+      "levels": ["No", "Yes", "Missing/Not collected"],
+      "binary": true
+    },
+    "dairy_group": {
+      "levels": ["No", "Yes", "Missing/Not collected"],
+      "binary": true
+    },
+    "sweet_food": {
+      "levels": ["No", "Yes", "Missing/Not collected"],
+      "binary": true
+    },
+    "sweet_drink": {
+      "levels": ["No", "Yes", "Missing/Not collected"],
+      "binary": true
+    },
+    "residence": {
+      "levels": ["Missing/Not collected", "Rural", "Urban"],
+      "binary": false
+    },
+    "wealth_quintile": {
+      "levels": ["Fourth", "Middle", "Missing/Not collected", "Poorest", "Richest", "Second"],
+      "binary": false
+    },
+    "maternal_education": {
+      "levels": ["Basic/primary or less", "Missing/Not collected", "Other/rare", "Other/unspecified", "Secondary"],
+      "binary": false
+    },
+    "household_head_education": {
+      "levels": ["Basic/primary or less", "Missing/Not collected", "None", "Other/rare", "Other/unspecified", "Secondary"],
+      "binary": false
+    },
+    "improved_drinking_water": {
+      "levels": ["No", "Yes", "Missing/Not collected"],
+      "binary": true
+    },
+    "water_insufficient": {
+      "levels": ["No", "Yes", "Missing/Not collected"],
+      "binary": true
+    },
+    "toilet_shared": {
+      "levels": ["No", "Yes", "Missing/Not collected"],
+      "binary": true
+    },
+    "handwashing_water": {
+      "levels": ["No", "Yes", "Missing/Not collected"],
+      "binary": true
+    },
+    "electricity": {
+      "levels": ["No", "Yes", "Missing/Not collected"],
+      "binary": true
+    },
+    "mobile_phone": {
+      "levels": ["No", "Yes", "Missing/Not collected"],
+      "binary": true
+    },
+    "internet_home": {
+      "levels": ["No", "Yes", "Missing/Not collected"],
+      "binary": true
+    },
+    "owns_land": {
+      "levels": ["No", "Yes", "Missing/Not collected"],
+      "binary": true
+    },
+    "owns_animals": {
+      "levels": ["No", "Yes", "Missing/Not collected"],
+      "binary": true
+    }
+  },
+  "original_map": [
+    {
+      "column": "floor_finishedNo",
+      "original_variable": "floor_finished"
+    },
+    {
+      "column": "floor_finishedYes",
+      "original_variable": "floor_finished"
+    },
+    {
+      "column": "floor_finishedMissing/Not collected",
+      "original_variable": "floor_finished"
+    },
+    {
+      "column": "birth_registeredYes",
+      "original_variable": "birth_registered"
+    },
+    {
+      "column": "birth_registeredMissing/Not collected",
+      "original_variable": "birth_registered"
+    },
+    {
+      "column": "water_on_premisesYes",
+      "original_variable": "water_on_premises"
+    },
+    {
+      "column": "water_on_premisesMissing/Not collected",
+      "original_variable": "water_on_premises"
+    },
+    {
+      "column": "roof_finishedYes",
+      "original_variable": "roof_finished"
+    },
+    {
+      "column": "roof_finishedMissing/Not collected",
+      "original_variable": "roof_finished"
+    },
+    {
+      "column": "televisionYes",
+      "original_variable": "television"
+    },
+    {
+      "column": "televisionMissing/Not collected",
+      "original_variable": "television"
+    },
+    {
+      "column": "improved_sanitationYes",
+      "original_variable": "improved_sanitation"
+    },
+    {
+      "column": "improved_sanitationMissing/Not collected",
+      "original_variable": "improved_sanitation"
+    },
+    {
+      "column": "age_months",
+      "original_variable": "age_months"
+    },
+    {
+      "column": "wall_finishedYes",
+      "original_variable": "wall_finished"
+    },
+    {
+      "column": "wall_finishedMissing/Not collected",
+      "original_variable": "wall_finished"
+    },
+    {
+      "column": "crowding_index",
+      "original_variable": "crowding_index"
+    },
+    {
+      "column": "crowding_index_missing",
+      "original_variable": "crowding_index"
+    },
+    {
+      "column": "child_sexMale",
+      "original_variable": "child_sex"
+    },
+    {
+      "column": "food_group_count",
+      "original_variable": "food_group_count"
+    },
+    {
+      "column": "minimum_dietary_diversityYes",
+      "original_variable": "minimum_dietary_diversity"
+    },
+    {
+      "column": "minimum_dietary_diversityMissing/Not collected",
+      "original_variable": "minimum_dietary_diversity"
+    },
+    {
+      "column": "severe_child_food_povertyYes",
+      "original_variable": "severe_child_food_poverty"
+    },
+    {
+      "column": "severe_child_food_povertyMissing/Not collected",
+      "original_variable": "severe_child_food_poverty"
+    },
+    {
+      "column": "moderate_child_food_povertyYes",
+      "original_variable": "moderate_child_food_poverty"
+    },
+    {
+      "column": "moderate_child_food_povertyMissing/Not collected",
+      "original_variable": "moderate_child_food_poverty"
+    },
+    {
+      "column": "any_child_food_povertyYes",
+      "original_variable": "any_child_food_poverty"
+    },
+    {
+      "column": "any_child_food_povertyMissing/Not collected",
+      "original_variable": "any_child_food_poverty"
+    },
+    {
+      "column": "breastfed_yesterdayYes",
+      "original_variable": "breastfed_yesterday"
+    },
+    {
+      "column": "breastfed_yesterdayMissing/Not collected",
+      "original_variable": "breastfed_yesterday"
+    },
+    {
+      "column": "animal_source_foodYes",
+      "original_variable": "animal_source_food"
+    },
+    {
+      "column": "animal_source_foodMissing/Not collected",
+      "original_variable": "animal_source_food"
+    },
+    {
+      "column": "egg_groupYes",
+      "original_variable": "egg_group"
+    },
+    {
+      "column": "egg_groupMissing/Not collected",
+      "original_variable": "egg_group"
+    },
+    {
+      "column": "flesh_food_groupYes",
+      "original_variable": "flesh_food_group"
+    },
+    {
+      "column": "flesh_food_groupMissing/Not collected",
+      "original_variable": "flesh_food_group"
+    },
+    {
+      "column": "dairy_groupYes",
+      "original_variable": "dairy_group"
+    },
+    {
+      "column": "dairy_groupMissing/Not collected",
+      "original_variable": "dairy_group"
+    },
+    {
+      "column": "sweet_foodYes",
+      "original_variable": "sweet_food"
+    },
+    {
+      "column": "sweet_foodMissing/Not collected",
+      "original_variable": "sweet_food"
+    },
+    {
+      "column": "sweet_drinkYes",
+      "original_variable": "sweet_drink"
+    },
+    {
+      "column": "sweet_drinkMissing/Not collected",
+      "original_variable": "sweet_drink"
+    },
+    {
+      "column": "meal_frequency",
+      "original_variable": "meal_frequency"
+    },
+    {
+      "column": "meal_frequency_missing",
+      "original_variable": "meal_frequency"
+    },
+    {
+      "column": "residenceRural",
+      "original_variable": "residence"
+    },
+    {
+      "column": "residenceUrban",
+      "original_variable": "residence"
+    },
+    {
+      "column": "wealth_quintileMiddle",
+      "original_variable": "wealth_quintile"
+    },
+    {
+      "column": "wealth_quintileMissing/Not collected",
+      "original_variable": "wealth_quintile"
+    },
+    {
+      "column": "wealth_quintilePoorest",
+      "original_variable": "wealth_quintile"
+    },
+    {
+      "column": "wealth_quintileRichest",
+      "original_variable": "wealth_quintile"
+    },
+    {
+      "column": "wealth_quintileSecond",
+      "original_variable": "wealth_quintile"
+    },
+    {
+      "column": "maternal_educationMissing/Not collected",
+      "original_variable": "maternal_education"
+    },
+    {
+      "column": "maternal_educationOther/rare",
+      "original_variable": "maternal_education"
+    },
+    {
+      "column": "maternal_educationOther/unspecified",
+      "original_variable": "maternal_education"
+    },
+    {
+      "column": "maternal_educationSecondary",
+      "original_variable": "maternal_education"
+    },
+    {
+      "column": "household_head_educationMissing/Not collected",
+      "original_variable": "household_head_education"
+    },
+    {
+      "column": "household_head_educationNone",
+      "original_variable": "household_head_education"
+    },
+    {
+      "column": "household_head_educationOther/rare",
+      "original_variable": "household_head_education"
+    },
+    {
+      "column": "household_head_educationOther/unspecified",
+      "original_variable": "household_head_education"
+    },
+    {
+      "column": "household_head_educationSecondary",
+      "original_variable": "household_head_education"
+    },
+    {
+      "column": "household_head_age",
+      "original_variable": "household_head_age"
+    },
+    {
+      "column": "household_head_age_missing",
+      "original_variable": "household_head_age"
+    },
+    {
+      "column": "household_size",
+      "original_variable": "household_size"
+    },
+    {
+      "column": "household_size_missing",
+      "original_variable": "household_size"
+    },
+    {
+      "column": "children_under5_household",
+      "original_variable": "children_under5_household"
+    },
+    {
+      "column": "improved_drinking_waterYes",
+      "original_variable": "improved_drinking_water"
+    },
+    {
+      "column": "improved_drinking_waterMissing/Not collected",
+      "original_variable": "improved_drinking_water"
+    },
+    {
+      "column": "water_collection_time",
+      "original_variable": "water_collection_time"
+    },
+    {
+      "column": "water_collection_time_missing",
+      "original_variable": "water_collection_time"
+    },
+    {
+      "column": "water_insufficientYes",
+      "original_variable": "water_insufficient"
+    },
+    {
+      "column": "water_insufficientMissing/Not collected",
+      "original_variable": "water_insufficient"
+    },
+    {
+      "column": "toilet_sharedYes",
+      "original_variable": "toilet_shared"
+    },
+    {
+      "column": "toilet_sharedMissing/Not collected",
+      "original_variable": "toilet_shared"
+    },
+    {
+      "column": "handwashing_waterYes",
+      "original_variable": "handwashing_water"
+    },
+    {
+      "column": "handwashing_waterMissing/Not collected",
+      "original_variable": "handwashing_water"
+    },
+    {
+      "column": "electricityYes",
+      "original_variable": "electricity"
+    },
+    {
+      "column": "electricityMissing/Not collected",
+      "original_variable": "electricity"
+    },
+    {
+      "column": "mobile_phoneYes",
+      "original_variable": "mobile_phone"
+    },
+    {
+      "column": "mobile_phoneMissing/Not collected",
+      "original_variable": "mobile_phone"
+    },
+    {
+      "column": "internet_homeYes",
+      "original_variable": "internet_home"
+    },
+    {
+      "column": "internet_homeMissing/Not collected",
+      "original_variable": "internet_home"
+    },
+    {
+      "column": "owns_landYes",
+      "original_variable": "owns_land"
+    },
+    {
+      "column": "owns_landMissing/Not collected",
+      "original_variable": "owns_land"
+    },
+    {
+      "column": "owns_animalsYes",
+      "original_variable": "owns_animals"
+    },
+    {
+      "column": "owns_animalsMissing/Not collected",
+      "original_variable": "owns_animals"
+    }
+  ],
+  "selected_vars_for_ml": ["floor_finished", "birth_registered", "water_on_premises", "roof_finished", "television", "improved_sanitation", "age_months", "wall_finished", "crowding_index", "child_sex", "food_group_count", "minimum_dietary_diversity", "severe_child_food_poverty", "moderate_child_food_poverty", "any_child_food_poverty", "breastfed_yesterday", "animal_source_food", "egg_group", "flesh_food_group", "dairy_group", "sweet_food", "sweet_drink", "meal_frequency", "residence", "wealth_quintile", "maternal_education", "household_head_education", "household_head_age", "household_size", "children_under5_household", "improved_drinking_water", "water_collection_time", "water_insufficient", "toilet_shared", "handwashing_water", "electricity", "mobile_phone", "internet_home", "owns_land", "owns_animals"],
+  "display_names": {
+    "age_months": "Age in months",
+    "child_sex": "Child sex",
+    "residence": "Residence",
+    "wealth_quintile": "Wealth quintile",
+    "maternal_education": "Maternal education",
+    "household_head_education": "Household-head education",
+    "household_head_sex": "Household-head sex",
+    "household_head_age": "Household-head age",
+    "household_size": "Household size",
+    "children_under5_household": "Children under five in household",
+    "crowding_index": "Household crowding index",
+    "improved_drinking_water": "Improved drinking water",
+    "water_on_premises": "Water source on premises",
+    "water_collection_time": "Water collection time",
+    "water_insufficient": "Water insufficiency",
+    "improved_sanitation": "Improved sanitation",
+    "toilet_shared": "Shared toilet",
+    "handwashing_water": "Water at handwashing place",
+    "handwashing_soap": "Soap at handwashing place",
+    "electricity": "Electricity",
+    "television": "Television",
+    "mobile_phone": "Mobile phone",
+    "internet_home": "Internet at home",
+    "floor_finished": "Finished floor",
+    "roof_finished": "Finished roof",
+    "wall_finished": "Finished exterior wall",
+    "owns_land": "Household owns land",
+    "owns_animals": "Household owns animals",
+    "food_group_count": "Dietary diversity count",
+    "minimum_dietary_diversity": "Minimum dietary diversity",
+    "severe_child_food_poverty": "Severe child food poverty",
+    "moderate_child_food_poverty": "Moderate child food poverty",
+    "any_child_food_poverty": "Any child food poverty",
+    "breastfed_yesterday": "Breastfed yesterday",
+    "animal_source_food": "Animal-source food",
+    "egg_group": "Egg consumption",
+    "flesh_food_group": "Flesh food consumption",
+    "dairy_group": "Dairy consumption",
+    "sweet_food": "Sweet food consumption",
+    "fried_salty_food": "Fried/salty sentinel foods",
+    "sweet_drink": "Sweet drinks",
+    "meal_frequency": "Meal frequency",
+    "diarrhea_recent": "Recent diarrhoea",
+    "cough_recent": "Recent cough",
+    "difficulty_breathing": "Difficulty breathing",
+    "health_insurance": "Health insurance",
+    "birth_registered": "Birth registered"
+  }
+}

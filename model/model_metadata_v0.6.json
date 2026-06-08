@@ -1,0 +1,112 @@
+{
+  "app_version": "v0.6",
+  "manuscript_title": "Development and Multicountry Temporal Validation of a Machine Learning Model for Child Stunting Risk Based on Food Poverty Indicators",
+  "model_name": "Gradient boosted trees",
+  "xgb_best_iteration": 131,
+  "target": "Prevalent stunting among children aged 6-23 months",
+  "target_definition": "WHO height-for-age z-score below -2 SD with valid anthropometry flag",
+  "source_data": "UNICEF MICS6/MICS7 public microdata",
+  "training_surveys": 36,
+  "internal_validation_surveys": 16,
+  "external_temporal_validation_surveys": 11,
+  "primary_analysis_n": 139649,
+  "primary_events": 37951,
+  "locked_binary_threshold": 0.261,
+  "risk_band_thresholds": {
+    "low_upper": 0.2377,
+    "intermediate_upper": 0.3683,
+    "high_lower": 0.3683
+  },
+  "external_temporal_validation": {
+    "n": 23475,
+    "events": 7592,
+    "auc": 0.6815,
+    "auc_lower": 0.6742,
+    "auc_upper": 0.6888,
+    "brier": 0.2059,
+    "calibration_intercept": 0.5572,
+    "calibration_slope": 1.1485,
+    "sensitivity_at_locked_threshold": 0.5921,
+    "specificity_at_locked_threshold": 0.6803,
+    "ppv_at_locked_threshold": 0.4695,
+    "npv_at_locked_threshold": 0.7772,
+    "high_risk_fraction_at_locked_threshold": 0.4078,
+    "detected_case_fraction_at_locked_threshold": 0.5921
+  },
+  "risk_group_summary": [
+    {
+      "cohort": "Development-training",
+      "risk_group": "Low",
+      "n": 42688,
+      "observed_stunting": 0.1421,
+      "median_predicted_risk": 0.159,
+      "cases": 6066
+    },
+    {
+      "cohort": "Development-training",
+      "risk_group": "Intermediate",
+      "n": 25613,
+      "observed_stunting": 0.3047,
+      "median_predicted_risk": 0.2951,
+      "cases": 7804
+    },
+    {
+      "cohort": "Development-training",
+      "risk_group": "High",
+      "n": 17075,
+      "observed_stunting": 0.4794,
+      "median_predicted_risk": 0.4366,
+      "cases": 8185
+    },
+    {
+      "cohort": "Internal validation",
+      "risk_group": "Low",
+      "n": 16380,
+      "observed_stunting": 0.1548,
+      "median_predicted_risk": 0.1593,
+      "cases": 2535
+    },
+    {
+      "cohort": "Internal validation",
+      "risk_group": "Intermediate",
+      "n": 8828,
+      "observed_stunting": 0.3415,
+      "median_predicted_risk": 0.2932,
+      "cases": 3015
+    },
+    {
+      "cohort": "Internal validation",
+      "risk_group": "High",
+      "n": 5590,
+      "observed_stunting": 0.4927,
+      "median_predicted_risk": 0.439,
+      "cases": 2754
+    },
+    {
+      "cohort": "External temporal validation",
+      "risk_group": "Intermediate",
+      "n": 7721,
+      "observed_stunting": 0.3926,
+      "median_predicted_risk": 0.2944,
+      "cases": 3031
+    },
+    {
+      "cohort": "External temporal validation",
+      "risk_group": "High",
+      "n": 3562,
+      "observed_stunting": 0.5609,
+      "median_predicted_risk": 0.4176,
+      "cases": 1998
+    },
+    {
+      "cohort": "External temporal validation",
+      "risk_group": "Low",
+      "n": 12192,
+      "observed_stunting": 0.2102,
+      "median_predicted_risk": 0.1632,
+      "cases": 2563
+    }
+  ],
+  "disclaimer": "For research demonstration and triage prioritization only. This calculator does not diagnose stunting and does not replace anthropometric measurement or clinical judgement.",
+  "generated_at": "2026-06-08 21:36:34.360559"
+}
